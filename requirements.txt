@@ -1,0 +1,19 @@
+# Python dependencies for RAG News Assistant
+langchain
+langchain-community
+langchain-openai
+streamlit
+fastapi
+uvicorn
+requests
+beautifulsoup4
+chromadb
+pinecone-client
+python-dotenv
+openai
+tiktoken
+sentence-transformers
+numpy
+pandas
+pytest
+python-multipart
